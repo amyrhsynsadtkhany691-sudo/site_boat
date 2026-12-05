@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Big Creek Marine Group</title>
+<link rel="shortcut icon" href="img/logo-icon.png" type="image/x-icon">
+<link rel="stylesheet" href="scss/style.css">
+
+</head>
+<body>
+<header class="hero">
+  <nav class="nav">
+    <a href="#" class="nav__logo">
+      <img src="img/Big-Creek-Logo-White-Horizontal.png" alt="Big Creek Marine Group">
+    </a>
+    <ul class="nav__links">
+      <li><a href="#" class="is_underline">Home</a></li>
+      <li><a href="#" class="is_underline">About</a></li>
+      <li><a href="#" class="is_underline">Sell</a></li>
+      <li><a href="#" class="is_underline">Contact</a></li>
+      <li><a href="#" class="is_underline btn btn--outline btn--shop" style="text-decoration: none; color: white;">Shop</a></li>
+    </ul>
+    <button id="btn_open_header" class="nav__btn"><img src="img/lines.png" width="20px" alt=""></button>
+  </nav>
+  <div class="hero__text">
+    <h1>Your next adventure</h1>
+    <p>Is out on the water, where endless dreams await.</p>
+  </div>
+
+  <form class="search" action="#">
+    <button type="button" class="search__open"><svg viewBox="0 0 24 24" width="18" height="18"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Search Our Boats</button>
+    <button type="button" class="search__filter" aria-label="Toggle filters" aria-expanded="false"><svg class="i-filter" viewBox="0 0 24 24" width="24" height="24"><path d="M4 7h16M7 12h10M10 17h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><svg class="i-close" viewBox="0 0 24 24" width="26" height="26"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+      
+    <div class="sheet">
+      <div class="sheet__top">
+        <label class="sort">
+          <span>Sort By&nbsp;</span>
+          <select>
+            <option>Length DESC</option>
+            <option>Length ASC</option>
+            <option>Price DESC</option>
+            <option>Price ASC</option>
+            <option>Year DESC</option>
+          </select>
+        </label>
+        <button type="button" class="sheet__close" style="font-size: 22px;" aria-label="Close search">
+        &times;
+        </button>
+      </div>
+      <div class="status">
+        <span class="status__label">Status</span>
+        <div class="toggle" role="group">
+          <button type="button" class="is-on">For Sale</button>
+          <button type="button">Sold</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="row row--main">
+          <!-- input search -->
+          <label class="field field--search"><svg viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search</span><input type="text" placeholder="All Boats"></label>
+          <!-- input year -->
+      <div class="rf" data-kind="year" data-min="1980" data-max="2026" data-step="1">
+        <span class="rf__mlabel">Year</span>
+        <button type="button" class="rf__trigger" aria-expanded="false"><span>Year</span><b class="rf__val">All</b></button>
+        <div class="rf__pop"><span class="rf__title">Year</span>
+          <div class="range"><i class="range__track"></i><input type="range" class="lo" min="1980" max="2026" step="1" value="1980" aria-label="Year min"><input type="range" class="hi" min="1980" max="2026" step="1" value="2026" aria-label="Year max"></div>
+          <div class="rf__ends"><span class="e-lo">Min</span><span class="e-hi">Max</span></div><b class="rf__mval">All</b></div>
+      </div>
+      <!-- input length -->
+      <div class="rf" data-kind="length" data-min="10" data-max="100" data-step="1">
+        <span class="rf__mlabel">Length</span>
+        <button type="button" class="rf__trigger" aria-expanded="false"><span>Length</span><b class="rf__val">All</b></button>
+        <div class="rf__pop"><span class="rf__title">Length</span>
+          <div class="range"><i class="range__track"></i><input type="range" class="lo" min="10" max="100" step="1" value="10" aria-label="Length min"><input type="range" class="hi" min="10" max="100" step="1" value="100" aria-label="Length max"></div>
+          <div class="rf__ends"><span class="e-lo">Min</span><span class="e-hi">Max</span></div><b class="rf__mval">All</b></div>
+      </div>
+      <!-- input price -->
+      <div class="rf" data-kind="price" data-min="0" data-max="1000000" data-step="5000">
+        <span class="rf__mlabel">Price</span>
+        <button type="button" class="rf__trigger" aria-expanded="false"><span>Price</span><b class="rf__val">All</b></button>
+        <div class="rf__pop"><span class="rf__title">Price</span>
+          <div class="range"><i class="range__track"></i><input type="range" class="lo" min="0" max="1000000" step="5000" value="0" aria-label="Price min"><input type="range" class="hi" min="0" max="1000000" step="5000" value="1000000" aria-label="Price max"></div>
+          <div class="rf__ends"><span class="e-lo">Min</span><span class="e-hi">Max</span></div><b class="rf__mval">All</b></div>
+      </div>
+          <button class="btn btn--dark search_desk" type="submit" style="order: 50;">Search <i class="arrow">→</i></button>
+        </div>
+        <div class="row row--mid">
+          <label class="field field--wide field--name"><span>Vessel Name</span><input type="text" placeholder="All"></label>
+          <div class="field field--wide field--loc"><span>Location</span><input placeholder="City" aria-label="City"><input placeholder="State" aria-label="State"><input placeholder="Country" aria-label="Country"></div>
+        </div>
+        <div class="row row--low">
+          <div class="cat"><button type="button" class="cat__trigger" aria-expanded="false"><span>Category</span><b class="cat__val">All</b></button>
+            <div class="cat__pop"><span class="rf__title">Category</span><ul><li><button type="button" class="is-on">All</button></li><li><button type="button">Bass Boats</button></li><li><button type="button">Bowrider</button></li><li><button type="button">Center Consoles</button></li><li><button type="button">Cruisers</button></li><li><button type="button">Deck Boats</button></li><li><button type="button">Express Cruiser</button></li><li><button type="button">Freshwater Fishing</button></li><li><button type="button">Houseboats</button></li><li><button type="button">Pontoon</button></li><li><button type="button">Runabouts</button></li><li><button type="button">Motor Yachts</button></li><li><button type="button">Sailboats</button></li></ul></div></div>
+          <div class="seg"><button type="button">New</button><button type="button">Used</button></div>
+          <div class="seg"><button type="button">Power</button><button type="button">Sail</button></div>
+        </div>
+        <button class="btn btn--dark search_mobile" type="submit" style="order: 50; width: 100%; background-color: rgb(46, 46, 155);">Search <i class="arrow">→</i></button>
+      </div>
+    </div>
+  </form>
+</header>
+
+<div class="toggle_header" id="toggle_header">
+  <div class="btn_close_header" id="btn_close_header">
+    <img src="img/icons8-close-white.svg" alt="" width="30px">
+  </div>
+  <ul>
+    <li><a href="#" class="is_underline">Home</a></li>
+    <li><a href="#" class="is_underline">About</a></li>
+    <li><a href="#" class="is_underline">Sell</a></li>
+    <li><a href="#" class="is_underline">Contact</a></li>
+    <li><a href="#" class="is_underline">Shop</a></li>
+  </ul>
+</div>
+
+<main>
+  <section class="intro">
+    <div class="intro__card">
+      <h2>We’re your boat buying & selling experts</h2>
+      <p>Whether it’s your first boat or you’re upgrading to a new dream, our team is here to help.</p>
+      <a href="#" class="btn btn--light btn--about">About Us <i class="arrow">→</i></a>
+    </div>
+    <div class="intro__title">
+      <p class="kicker">Big Creek Marine Group</p>
+      <h2>Helping seekers of unforgettable moments</h2>
+    </div>
+  </section>
+
+  <section class="listings">
+    <a href="#" class="btn btn--sky listings__all">All Listings <i class="arrow">→</i></a>
+    <div class="listings__grid">
+      <a href="#" class="boat">
+        <img src="img/2025-sea-ray-sundancer-320-power-10272182-20260803120630041-2.jpg" alt="2025 Sea Ray Sundancer 320">
+        <div class="boat__meta">
+          <span style="color: blue;">
+          <svg style="margin-right: 4px;" viewBox="0 0 24 24" width="16"
+              fill="none" stroke="currentColor"
+              stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+              <circle cx="12" cy="10" r="2.7"/>
+          </svg>Buford</span>
+          <span class="price">$399,900</span>
+        </div>
+        <h3>2025 Sea Ray Sundancer 320</h3>
+      </a>
+      <a href="#" class="boat">
+        <img src="img/2009-sea-ray-280-sundeck-power-9906925-20250811180805419-1.jpg" alt="2009 Sea Ray 280 Sundeck">
+        <div class="boat__meta">
+          <span style="color: blue;">
+          <svg style="margin-right: 4px;" viewBox="0 0 24 24" width="16"
+              fill="none" stroke="currentColor"
+              stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+              <circle cx="12" cy="10" r="2.7"/>
+          </svg>Flowery Branch</span>
+          <span class="price">$34,900</span>
+        </div>
+        <h3>2009 Sea Ray 280 Sundeck</h3>
+      </a>
+      <a href="#" class="boat">
+        <img src="img/2001-ranger-518svx-comanche-power-10255583-20260717190556893-2.jpg" alt="2001 Ranger 518SVX Comanche">
+        <div class="boat__meta">
+          <span style="color: blue;">
+          <svg style="margin-right: 4px;" viewBox="0 0 24 24" width="16"
+              fill="none" stroke="currentColor"
+              stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+              <circle cx="12" cy="10" r="2.7"/>
+          </svg>Flowery Branch</span>
+          <span class="price">$24,900</span>
+        </div>
+        <h3>2001 Ranger 518SVX Comanche</h3>
+      </a>
+    </div>
+  </section>
+
+  <section class="banner">
+    <h2>Less time searching more time<em> living</em></h2>
+    <div class="banner__cta">
+      <a href="#" class="btn btn--light">Our Listings</a>
+      <a href="#" class="btn btn--outline">Sell With Us</a>
+    </div>
+  </section>
+
+  <section class="vessels">
+    <h2>Choose your ideal vessel</h2>
+    <div class="vessels__grid">
+      <a href="#" class="vessel" style="background: no-repeat url(img/big-creek-marine-group-o9oQaOGpLz0-2048x1364.jpg); background-size: cover; background-position-x: center;"><strong>Motor Yachts</strong><small>Luxury &amp; Speed Combined</small></a>
+      <a href="#" class="vessel" style="background: no-repeat url(img/bigcreek-runabouts-image.jpeg); background-size: cover; background-position-x: center;"><strong>Runabouts</strong><small>Freedom and Flexibility</small></a>
+      <a href="#" class="vessel" style="background: no-repeat url(img/big-creek-marine-group-cover-3-2048x1241.jpg); background-size: cover; background-position-x: center;"><strong>All Boats</strong><small>View All Our Boat Listings</small></a>
+    </div>
+  </section>
+
+  <section class="reviews">
+    <div class="reviews__head">
+      <h2>Professional capable & qualified</h2>
+      <p>Hear From Our Delighted Clients Who Have Experienced The Big Creek Marine Group Difference.</p>
+    </div>
+
+    <div class="reviews__track">
+      <blockquote class="review"><h3>“Honest, Professional, and Great Selection!”</h3><p>I spent weeks looking for the right boat before finding Big Creek Marine Group, and I’m so glad I did. They had a great selection of well-maintained boats at fair prices. The staff was incredibly helpful and never pressured me into a decision.</p></blockquote>
+      <blockquote class="review"><h3>“Sold My Boat Fast with No Stress!”</h3><p>Selling my boat through Big Creek Marine Group was a fantastic experience. They gave me a fair valuation, handled all the marketing, and found a buyer quickly. I didn’t have to worry about negotiations or paperwork—they took care of everything! If you’re looking to sell your boat without the headache, this is the place to go.</p></blockquote>
+      <blockquote class="review"><h3>“Honest, Professional, and Great Selection!”</h3><p>I spent weeks looking for the right boat before finding Big Creek Marine Group, and I’m so glad I did. They had a great selection of well-maintained boats at fair prices. The staff was incredibly helpful and never pressured me into a decision.</p></blockquote>
+      <blockquote class="review"><h3>“Honest, Professional, and Great Selection!”</h3><p>I spent weeks looking for the right boat before finding Big Creek Marine Group, and I’m so glad I did. They had a great selection of well-maintained boats at fair prices. The staff was incredibly helpful and never pressured me into a decision.</p></blockquote>
+    </div>
+    <div class="reviews__nav"><button id="Previous">←</button><button id="Next">→</button></div>
+  </section>
+
+  <section class="sell">
+    <img src="img/big-creek-marine-group-170856249-scaled-e1745892411570-2048x1366.jpeg" alt="Boat owner at the helm">
+    <div class="sell__body">
+      <h2>Boat selling experts</h2>
+      <p>When you’re ready for your next adventure, our team will guide you through the process of selling your boat.</p>
+      <ul class="steps">
+        <li>✓✓ <span>Assessment</span></li>
+        <li>✓✓ <span>Listing</span></li>
+        <li>✓✓ <span>Sold</span></li>
+      </ul>
+      <a href="#" class="btn btn--light btn--sell">Sell With Us <i class="arrow">→</i></a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer__brand">
+    <img src="img/Big-Creek-Logo-White-Horizontal.png" alt="Big Creek Marine Group">
+    <p>We help guide people on their next boat journey!</p>
+  </div>
+  <div class="footer__contact">
+    <h4>Call/Text</h4>
+    <a href="tel:+19432133001">+1 (943) 213-3001</a>
+    <h4>Email</h4>
+    <a href="mailto:mike@bigcreekboats.com">mike@bigcreekboats.com</a>
+  </div>
+  <div class="footer__nav">
+    <ul class="section_1">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+      <li><a href="#">Sell With Us</a></li>
+      <li><a href="#">Shop</a></li>
+    </ul>
+    <ul class="section_2">
+      <li><a href="#">Facebook</a></li>
+      <li><a href="#">Youtube</a></li>
+    </ul>
+  </div>
+  <div class="footer__legal">
+    <span>Designed by <a href="#">Huntsman Media</a></span>
+    <a href="#">Privacy Policy</a>
+    <span>© 2026. All Rights Reserved.</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>

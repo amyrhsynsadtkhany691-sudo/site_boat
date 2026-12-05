@@ -1,0 +1,115 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 6px; 
+  background: $page;
+  color: $ink;
+  font: 400 16px/1.5 $body;
+  scroll-behavior: smooth;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:is(.is_underline):hover{
+  text-decoration: underline;
+}
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+h1, h2, h3, h4, p {
+  margin: 0;
+}
+:focus-visible {
+  outline: 3px solid $sky;
+  outline-offset: 3px;
+}
+h2 {
+  @include display(clamp(28px, 4vw, 52px));
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px; 
+  padding: 11px 21px;
+  border-radius: 999px;
+  font: 500 15px $body;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: all .2s, color .2s, transform .2s;
+  &--light {
+    background: #fff;
+    color: $blue;
+    &:hover {
+      background: $ice;
+    }
+  }
+  &--about {
+    margin-left: auto;
+    font-size: 20px;
+  }
+  &--outline {
+    border-color: #fff;
+    color: #fff;
+    &:hover {
+      background: #fff;
+      color: $blue;
+    }
+  }
+  &--shop {
+    text-decoration: none;
+    &:hover {
+      background-color: rgba($color: #fff, $alpha: 0.2);
+    }
+  }
+  &--dark {
+    background: #4b566c;
+    color: #fff;
+    padding: 1.1em 1.8em;
+    font-size: 17px;
+    &:hover {
+      background: $navy;
+    }
+  }
+  &--sky {
+    background: $sky;
+    color: #fff;
+    &:hover {
+      background: $blue;
+    }
+  }
+  .arrow {
+    font-style: normal;
+    transition: transform .2s;
+  }
+  &:hover .arrow {
+    transform: translateX(3px);
+  }
+  &--sell{
+    font-size: 18px;
+    font-weight: 500;
+  }
+}
+.search_desk{
+  display: none;
+  @include up{
+    display: block;
+  }
+}
+.search_mobile{
+  display: block;
+  @include up{
+    display: none;
+  }
+}

@@ -1,0 +1,23 @@
+$navy: #0f183f;
+$blue: #1b3a82;
+$sky: #2ea3e0;
+$ice: #bfe3f3;
+$page: #fbfdff;
+$ink: #0f1b3d;
+$glass: rgba(120, 130, 150, .55);
+
+
+
+$bp-md: 760px;
+$radius: 28px;
+@mixin up($bp: $bp-md) {
+    @media (min-width: $bp) { @content; }
+}
+
+@mixin display($size) {
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 1.08;
+    font-size: $size;
+    letter-spacing: .02em;
+}
